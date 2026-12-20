@@ -1,0 +1,16 @@
+#!/bin/sh
+#
+# Checkout the current repository main branch.
+
+branch=$(git symbolic-ref --short refs/remotes/origin/HEAD 2>/dev/null)
+branch=${branch#origin/}
+
+if [ -z "$branch" ]; then
+  if git rev-parse --verify main >/dev/null 2>&1; then
+    branch=main
+  else
+    branch=master
+  fi
+fi
+
+git checkout "$branch"

@@ -1,0 +1,23 @@
+[branch]
+    sort = -committerdate
+[diff]
+    algorithm = histogram
+    colorMoved = default
+[fetch]
+    prune = true
+[init]
+    defaultBranch = main
+[merge]
+    conflictstyle = zdiff3
+[pager]
+    branch = false
+[pull]
+    rebase = true
+[push]
+    autoSetupRemote = true
+    default = simple
+[rerere]
+    enabled = true
+[user]
+    name = Alexandre Bordiere
+    email = alexandre@bordiere.com
